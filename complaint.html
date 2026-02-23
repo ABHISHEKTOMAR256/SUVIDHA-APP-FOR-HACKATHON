@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submit Complaint - Suvidha</title>
+    <link rel="stylesheet" href="complaint.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1 id="deptTitle">Department Complaint</h1>
+        <nav>
+            <button onclick="goHome()">Dashboard</button>
+            <button onclick="openRequests()">My Requests</button>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <form id="complaintForm" onsubmit="event.preventDefault(); submitRequest();">
+            <label for="message">Describe your issue:</label>
+            <textarea id="message" placeholder="Write your complaint here..." required></textarea>
+            
+            <button type="button" onclick="startVoice()">🎤 Speak</button>
+            <button type="submit">Submit Complaint</button>
+        </form>
+    </main>
+</body>
+</html>

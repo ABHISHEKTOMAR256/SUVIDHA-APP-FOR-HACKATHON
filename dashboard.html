@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Suvidha</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Suvidha Dashboard</h1>
+        <nav>
+            <button onclick="openDashboard()">Dashboard</button>
+            <button onclick="openRequests()">My Requests</button>
+            <button onclick="openProfile()">Profile</button>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Departments</h2>
+            <div class="departments">
+                <button onclick="goToComplaint('Electricity')">⚡ Electricity</button>
+                <button onclick="goToComplaint('Water')">💧 Water</button>
+                <button onclick="goToComplaint('Gas')">🔥 Gas</button>
+                <button onclick="goToComplaint('Road')">🛣️ Road</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Information</h2>
+            <p id="infoText">A unified digital platform for citizens to register complaints and access smart city services.</p>
+        </section>
+    </main>
+</body>
+</html>
